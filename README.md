@@ -67,4 +67,4 @@ See [historical reproduction](docs/REPRODUCIBILITY.md), [method changes](docs/ME
 
 The original preprocessing notebooks identify the public [Fs MD trajectories](https://figshare.com/articles/dataset/Fs_MD_Trajectories/1030363). Raw trajectories, trained weights and manuscript text were not included in the supplied archive. Check data reuse terms before redistribution. The historical model references Kingma and Welling, [Auto-Encoding Variational Bayes](https://arxiv.org/abs/1312.6114).
 
-The manuscript citation, author list, DOI, archival release identifier and software license must be completed by the authors before public release. No license or institutional approval is inferred from the supplied code.
+The manuscript citation, author list, DOI, archival release identifier and software license must be completed by the authors before public release.  
