@@ -1,0 +1,16 @@
+name: Python tests
+on: [push, pull_request]
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e '.[test,train]'
+      - run: pytest -q
+      - run: |
+          md-cvae synthetic --output data/demo.h5 --frames 20 --atoms 5
+          md-cvae train --input data/demo.h5 --output runs/demo --epochs 1
+          md-cvae plot --run runs/demo
